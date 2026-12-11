@@ -1,0 +1,8 @@
+﻿.env
+.env.*
+!.env.example
+**/serviceAccountKey.json
+**/venv/
+**/__pycache__/
+**/.dart_tool/
+**/build/
